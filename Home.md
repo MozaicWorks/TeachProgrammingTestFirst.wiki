@@ -67,3 +67,33 @@ Some of the possible challenges have proven to be less difficult than expected:
 * students find the test-first approach natural, since they don't know another approach
 
 It is important to clarify that these have been very limited experiments in scope and size (probably around 5 people), and have been performed empirically. 
+
+# Common Disputes
+
+When discussing this method, a few common disputes appear that we will address next.
+
+1. Isn't it difficult for students to do something extra to learning programming?
+
+This statement comes from a mindset of people who have learned programming first and TDD later, most likely without mastering the technique. The experienced TDDers will tell you that TDD is programming, it is not extraneous to programming. 
+
+Moreover, from a beginner's perspective, whatever they learn as programming is programming. Tests are not an extra thing to do, they are part of programming, because they help you solve problems while building on solid ground. In terms of flow, this beats the alternative of writing hundreds of lines of code and only then digging for errors.
+
+Another argument is that tests are easier to write than code. Tests require less syntactic knowledge than writing the production code and are therefore easier to learn.
+
+Finally, there's an argument by analogy. If you were a prospective accountant, would you find it extra work to start from the fundamental idea of double-entry book keeping, or would you find it as normal accounting? As a person who learns how to ride a bicycle, would you complain about the extra weight of the learner wheels? The same happens with tests.
+
+2. What if you meet a problem that can't be solved with TDD?
+
+This is a valid concern, since we have little evidence on the limits of applicability of TDD. What we can say based on the industry experience with TDD, is that most of the problems from software development can be solved with TDD. However, problems of a highly algorithmic nature may require different approaches; notable examples include cryptography, high performance sorting, or Sudoku solver. It's worth noting though that most software developers use off-the-shelf algorithms, rarely building their own. But when they do, they should be aware of the limits of TDD.
+
+# Hypothesis
+
+Here are a few hypothesis that deserve further investigation:
+
+* The benefits of TDD reported by high performers can be obtained for the others by teaching TDD early
+* A test-first approach to programming is more effective than the traditional one due to improved flow, organic introduction of programming constructs, and building of the duplication detection skill early on
+* Beginners in programming will have no resistance to learning through a test-first approach; in fact they will find it natural and easier
+
+# Remarks
+
+We can add to the learning method more than writing tests first. For example, in the case of languages with manual memory management like C++, we can introduce in the learning cycle a memory leak detector. This allows students to find memory leaks early on instead of hunting them down after writing hundreds of lines of code.
