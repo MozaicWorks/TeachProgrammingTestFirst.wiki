@@ -24,6 +24,8 @@ I am of course wary of the possible ramifications of this way of teaching progra
 
 I will end with this: it is my hope that more people would repeat these experiments in a more scientific manner and report on their results in a proper scientific manner. While I am open to supporting these approaches, I lack the necessary skills and time to perform these experiments on my own. I have decided to open up this wiki so that we can discuss the merits and critique of this learning approach, in the hope that we can all learn from it.
 
+The goal of software development education should be as much to create good habits as it is to teach software development practices. These good habits develop only with practice and time. Early practice will pay off with enormous interest, so I hope you will seriously consider the early practice of TDD for students.
+
 Thank you,
 Alex Bolboaca
 
